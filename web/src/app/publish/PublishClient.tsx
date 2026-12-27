@@ -424,7 +424,7 @@ export default function PublishClient() {
                       Terms &amp; Conditions
                     </Link>{' '}
                     and{' '}
-                    <Link href="/cancellation-refund-policy" target="_blank" className="text-royal-600 dark:text-royal-400 underline font-semibold">
+                    <Link href="/refund-policy" target="_blank" className="text-royal-600 dark:text-royal-400 underline font-semibold">
                       Cancellation &amp; Refund Policy
                     </Link>.
                   </span>
@@ -494,7 +494,7 @@ export default function PublishClient() {
                   </>
                 ) : (
                   <>
-                    <span>Proceed to Payment (₹99.00) &amp; Submit</span>
+                    <span>Proceed to Payment (₹299.00) &amp; Submit</span>
                     <ArrowRight className="w-4 h-4" />
                   </>
                 )}
@@ -528,8 +528,8 @@ export default function PublishClient() {
             <div className="flex items-center justify-between">
               <span>Editorial Evaluation Fee:</span>
               <div className="text-right">
-                <span className="font-bold text-ink-950 dark:text-ink-50 text-sm">₹99.00 INR</span>
-                <span className="text-xs line-through text-ink-400 ml-1.5">₹399.00</span>
+                <span className="font-bold text-ink-950 dark:text-ink-50 text-sm">₹299.00 INR</span>
+                
               </div>
             </div>
           </div>

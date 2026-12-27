@@ -18,7 +18,7 @@ export const PRODUCT_CATALOG: Record<
   },
   article_submission: {
     name: 'Article Manuscript Editorial Evaluation Fee',
-    amountPaise: 9900, // ₹99.00 (discounted from ₹399.00)
+    amountPaise: 29900, // ₹299.00 official article editorial evaluation fee
     currency: 'INR',
   },
   quiz_registration: {

@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  distDir: '../.next',
+  distDir: '.next',
   reactStrictMode: true,
   productionBrowserSourceMaps: false,
   poweredByHeader: false,

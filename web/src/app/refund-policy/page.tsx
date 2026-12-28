@@ -233,7 +233,7 @@ export default function RefundPolicyPage() {
               <span>Nature of Submission and Evaluation Fees</span>
             </h3>
             <p>
-              The article editorial evaluation fee is ₹299, payable before the Editorial Board begins its review. Payment covers the review process and does not guarantee acceptance or publication. If the final editorial decision is to reject the article, Lex Minds will issue a full 100% refund of the ₹299 fee to the original payment method. If the article is approved, the fee is retained for the editorial evaluation service.
+              The article editorial evaluation fee is ₹249, payable before the Editorial Board begins its review. Payment covers the review process and does not guarantee acceptance or publication. If the final editorial decision is to reject the article, Lex Minds will issue a full 100% refund of the ₹249 fee to the original payment method. If the article is approved, the fee is retained for the editorial evaluation service.
             </p>
           </div>
 
@@ -280,7 +280,7 @@ export default function RefundPolicyPage() {
                   Substantive Deficit Tier (Significantly Below Benchmark)
                 </h4>
                 <p className="text-xs sm:text-sm text-ink-600 dark:text-ink-400 leading-relaxed">
-                  Articles that fundamentally fail our legal analysis or academic standards will be rejected. Authors in this tier will receive a <strong>Comprehensive Evaluation &amp; Critique Report</strong> detailing the structural failures and research gaps. Because the final decision is rejection, the full ₹299 evaluation fee will be refunded to the original payment method.
+                  Articles that fundamentally fail our legal analysis or academic standards will be rejected. Authors in this tier will receive a <strong>Comprehensive Evaluation &amp; Critique Report</strong> detailing the structural failures and research gaps. Because the final decision is rejection, the full ₹249 evaluation fee will be refunded to the original payment method.
                 </p>
               </div>
 
@@ -294,7 +294,7 @@ export default function RefundPolicyPage() {
                   Plagiarism &amp; Academic Dishonesty
                 </h4>
                 <p className="text-xs sm:text-sm text-ink-600 dark:text-ink-400 leading-relaxed">
-                  Submissions found to contain unoriginal content, uncredited citations, or fabricated material may be rejected outright without a resubmission opportunity or detailed feedback report. The full ₹299 evaluation fee will nevertheless be refunded when the final decision is rejection.
+                  Submissions found to contain unoriginal content, uncredited citations, or fabricated material may be rejected outright without a resubmission opportunity or detailed feedback report. The full ₹249 evaluation fee will nevertheless be refunded when the final decision is rejection.
                 </p>
               </div>
             </div>

@@ -13,12 +13,12 @@ export const PRODUCT_CATALOG: Record<
 > = {
   internship_enrollment: {
     name: 'September Two-Week Legal Media Internship',
-    amountPaise: 5900, // ₹59.00 (₹39.00 base fee + ₹20.00 late fee, discounted from ₹299.00)
+    amountPaise: 5900, // ₹59.00 (₹39.00 base fee + ₹20.00 late fee, discounted from ₹249.00)
     currency: 'INR',
   },
   article_submission: {
     name: 'Article Manuscript Editorial Evaluation Fee',
-    amountPaise: 29900, // ₹299.00 official article editorial evaluation fee
+    amountPaise: 24900, // ₹249.00 official article editorial evaluation fee
     currency: 'INR',
   },
   quiz_registration: {

@@ -494,7 +494,7 @@ export default function PublishClient() {
                   </>
                 ) : (
                   <>
-                    <span>Proceed to Payment (₹299.00) &amp; Submit</span>
+                    <span>Proceed to Payment (₹249.00) &amp; Submit</span>
                     <ArrowRight className="w-4 h-4" />
                   </>
                 )}
@@ -528,7 +528,7 @@ export default function PublishClient() {
             <div className="flex items-center justify-between">
               <span>Editorial Evaluation Fee:</span>
               <div className="text-right">
-                <span className="font-bold text-ink-950 dark:text-ink-50 text-sm">₹299.00 INR</span>
+                <span className="font-bold text-ink-950 dark:text-ink-50 text-sm">₹249.00 INR</span>
                 
               </div>
             </div>

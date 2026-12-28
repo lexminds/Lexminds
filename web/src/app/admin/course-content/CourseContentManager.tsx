@@ -86,7 +86,7 @@ export default function CourseContentManager() {
     setError(''); setNotice(''); setUploadingLesson(lesson.id); setProgress(0);
     try {
       const setup = await request('/api/admin/course-content/upload-url', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ kind, lessonId: lesson.id, courseId, fileName: file.name, contentType: file.type || (kind === 'pdf' ? 'application/pdf' : ''), size: file.size }) });
-      const endpoint = `https://${setup.storageHost}/storage/v1/upload/resumable/sign`;
+      const endpoint = `https://${setup.storageHost}/storage/v1/upload/resumable`;
       const metadata = { bucketName: setup.bucket, objectName: setup.path, contentType: setup.contentType, cacheControl: '3600' };
       const encoded = Object.entries(metadata).map(([k, v]) => `${k} ${btoa(String(v))}`).join(',');
       const create = await fetch(endpoint, { method: 'POST', headers: { 'Tus-Resumable': '1.0.0', 'Upload-Length': String(file.size), 'Upload-Metadata': encoded, 'x-signature': setup.token } });

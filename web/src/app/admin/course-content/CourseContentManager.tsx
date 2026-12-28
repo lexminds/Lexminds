@@ -97,7 +97,7 @@ export default function CourseContentManager() {
       const chunkSize = 6 * 1024 * 1024;
       while (offset < file.size) {
         const chunk = file.slice(offset, Math.min(offset + chunkSize, file.size));
-        const patch = await fetch(new URL(location, endpoint).toString(), { method: 'PATCH', headers: { 'Tus-Resumable': '1.0.0', 'Upload-Offset': String(offset), 'Content-Type': 'application/offset+octet-stream' }, body: chunk });
+        const patch = await fetch(new URL(location, endpoint).toString(), { method: 'PATCH', headers: { 'Tus-Resumable': '1.0.0', 'Upload-Offset': String(offset), 'Content-Type': 'application/offset+octet-stream', 'x-signature': setup.token }, body: chunk });
         if (!patch.ok) throw new Error((await patch.text()) || 'Upload interrupted. Please retry.');
         const nextOffset = Number(patch.headers.get('Upload-Offset'));
         offset = Number.isFinite(nextOffset) && nextOffset > offset ? nextOffset : offset + chunk.size;
